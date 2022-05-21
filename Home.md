@@ -1,1 +1,1 @@
-See notes on stories - https://github.com/ohAtich/blogohno/blob/main/saga.md
+See notes on stories - https://github.com/ohAitch/blogohno/blob/main/saga.md
